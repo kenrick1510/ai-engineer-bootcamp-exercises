@@ -9,6 +9,10 @@ sessions/
 # The Session 4 practice repository. It is its own small Git repository.
 practice_repo/
 
+vectors.npz
+
 # Python and notebook clutter
 __pycache__/
 .ipynb_checkpoints/
+
+.DS_Store
